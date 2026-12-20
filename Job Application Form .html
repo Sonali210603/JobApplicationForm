@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <style>
+          *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        body
+        {
+            background-color: var(--bg);
+            display:flex;
+
+            justify-content: center;
+            align-items: center;
+           min-height: 100vh;
+           padding: 30px;
+        }
+        :root
+        {
+            --primary:#2563EB;
+            --success:#16A34A;
+            --danger:#DCEAFE;
+            --bg:#DBEAFE;
+            --white:#FFFFFF;
+            --text:#040404;
+            --border:#485563;
+            --seconary:#1f2937;
+        }
+        .container
+        {
+            width: 400px;
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgb(10, 75, 187);
+        }
+        h1
+        {
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary);
+        }
+label
+{
+    display: block;
+   color: var(--text);
+    margin-bottom: 8px;
+    font-weight: bold;
+
+}
+input
+{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 1rem;
+
+}
+
+#check:checked+label
+{
+    color: green;
+
+}
+button
+{
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: var(--primary);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+
+}
+button:hover
+{
+    background: var(--success);
+}
+button:active{
+    transform:scale(0.9);
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Job Application Form</h1>
+        <form>
+            <label> Application ID</label>
+            <input type="text" value="APP2026001" readonly>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Full Name ">
+            <label>Email</label>
+             <input type="text" placeholder="Enter Email Address">
+             <label>Phone Number</label>
+             <input type="text" placeholder="Enter Mobile Number">
+             <label>Experience (Years)</label>
+             <input type="text" placeholder="Enter Experience">
+             <label>Expected Salary</label>
+              <input type="number" min="10000" max="500000" placeholder="Enter Expected Salary"  required>
+              <label for="resume">Upload Resume</label>
+              <input type="file" id="resume" required>
+              <label></label>
+              <input type="checkbox" id="css">
+              <label for="html">HTML</label>
+              <input type="checkbox" id="css">
+              <label for="CSS">CSS</label>
+              <input type="checkbox" id="css">
+              <label for="JavaScript ">JavaScript </label>
+              <input type="checkbox" id="css">
+              <label for="java">Java</label>
+               <input type="checkbox" id="css">
+              ,<label for="Address">Address</label> 
+              <textarea id="address" rows="4" placeholder="Enter Your Address"></textarea>
+              <input type="checkbox" id="check">
+                <label for="check">I Accept The Declaration</label>
+                <button type="submit">Apply</button>
+        </form>
+
+    </div>
+</body>
+</html>
